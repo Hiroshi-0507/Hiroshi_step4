@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>入力内容の確認</title>
+    <link rel="stylesheet" href="style_confirm.css">
+</head>
+<body>
+    <h1>入力内容の確認</h1>
+
+    <dl class="confirm-section">
+        <dt>利用者名</dt>
+        <dd><?php echo $h($inputs['user_name']); ?></dd>
+
+        <dt>書籍タイトル</dt>
+        <dd><?php echo $h($inputs['book_title']); ?></dd>
+
+        <dt>図書コード</dt>
+        <dd><?php echo $h($inputs['book_code']); ?></dd>
+
+        <dt>貸出期間（日）</dt>
+        <dd><?php echo $h($inputs['loan_days']); ?></dd>
+
+        <dt>備考</dt>
+        <dd><?php echo $h($inputs['remarks']); ?></dd>
+    </dl>
+
+    <div class="confirm-actions">
+        <a href="form_book.php">入力画面に戻る</a>
+    </div>
+</body>
+</html>

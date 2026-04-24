@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+}
+
+form {
+  width: 400px;
+  margin: 0 auto;
+}
+
+h1 {
+    /* ßmargin: 0 auto; */
+    text-align: center;
+    margin-top: 0;
+    padding: 10px;
+    margin-bottom: 0;;
+}
+main {
+    background-color: gray;
+    min-height: 100vh;
+}
+.form {
+    background-color: white;
+    width: 80%;
+    margin: auto;
+    height: 650px; 
+}
+button {
+    background-color: rgb(73, 73, 206);
+}
