@@ -1,4 +1,4 @@
-body {
+/*body {
   margin: 0;
 }
 
@@ -8,7 +8,7 @@ form {
 }
 
 h1 {
-    /* ßmargin: 0 auto; */
+    /* ßmargin: 0 auto; *//*
     text-align: center;
     margin-top: 0;
     padding: 10px;
@@ -26,4 +26,87 @@ main {
 }
 button {
     background-color: rgb(73, 73, 206);
+}*/
+/*ページ全体のベース：余白リセット、画面の高さ、背景色*/
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #9e9e9e;
+}
+
+/*メインエリア：縦・横方向に内容を中央寄せ寄せ（Flexbox）
+flex-direction:columnで子要素を縦に並べる*/
+main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+}
+
+/*見出し：中央揃え、下にだけ余白、文字サイズと色*/
+h1 {
+    text-align: center;
+    margin: 0 0 16px;
+    font-size: 1.5rem;
+}
+
+/*白いカード風の枠（フォーム全体を包む包む.form）
+max-widthでひろすぎない幅に制限、margin:0 autoで横方向の中央寄せにも使える*/
+.form {
+    background-color: #fff;
+    width: 80%;
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 28px 32px 32px;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0,12);
+}
+/*<form>タグ自体の幅だけ指定（中の入力欄をいっぱいに使うため）　*/
+form {
+    width: 100%;
+    margin: 0;
+}
+/*ラベル＋入力の１かたまりごとの下余白 */
+.form-group {
+    margin-bottom: 18px;
+}
+/*ラベルをブロック表示＝上にラベル、下に入力の縦並びにしやすい*/
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+/*form.phpで入力を<p>で包んでいるので、余計な余白を消す*/
+.form-group p {
+    margin: 0;
+}
+/*テキスト入力の幅を100%にし、テキストの右端が枠の右端にくるようにする*/
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+textarea、
+select {
+    width: 80%;
+    padding: 10px 12px;
+    border: 1px solid #bdbdbd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+/*送信ボタンを置く行：上に余白、中身は中央*/
+.form-actions {
+    margin-top: 24px;
+    text-align: center;
+}
+/*送信ボタン：hoverで色が変わるようにtransition を指定*/
+button[type="submit"] {
+    background-color: #1565c0;
+    color: #fff;
+    border: none;
+    padding: 10px 40px;
+    border-radius: 6px;
+    cursor: pointer;
 }

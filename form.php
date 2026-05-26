@@ -12,28 +12,28 @@
     <div class="form">
     <form action="conform.php" method="post" novalidate>
         <div class="form-group">
-            <label for="name">名前: <span class="required"></span></label>
-            <p><input type="text" id="name" name="name" value="" placeholder="例：山田 太郎"></p>
+            <label for="name">名前</label>
+            <p><input type="text" id="name" name="name" required></p>
         </div>
 
         <div class="form-group">
             <label for="age">年齢:</label>
-            <p><input type="text" id="age" name="age" value=""></p>
+            <p><input type="text" id="age" name="age" min="0" max="150" required></p>
         </div>
 
         <div class="form-group">
-            <label for="phone">電話番号: <span class="required"></span></label>
-            <p><input type="text" id="phone" name="phone" value="" maxlength="10">
+            <label for="phone">電話番号</label>
+            <p><input type="text" id="phone" name="phone" required></p>
         </div>
 
         <div class="form-group">
-            <label for="email">メールアドレス: <span class="required"></span></label>
-            <p><input type="text" id="email" name="email" value="" min="1" max="30"></p>
+            <label for="email">メールアドレス</label>
+            <p><input type="text" id="email" name="email" required></p>
         </div>
 
         <div class="form-group">
             <label for="address">住所:</label>
-            <p><textarea id="address" name="address"></textarea></p>
+            <p><input type="text" id="address" name="address" required></input></p>
         </div>
 
         <div class="form-group">
@@ -43,12 +43,16 @@
 
         <div class="form-group">
             <label for="gender">性別:</label>
-            <p><select id="gender" name="gender">
+            <p>
+                <select id="gender" name="gender">
                 <option value="male">男性</option>
                 <option value="female">女性</option>
-            </select></p>
+                </select>
+            </p>
         </div>
-        <p><button type="submit">送信</button></p>
+        <div class="form-actions">
+        <button type="submit">送信</button>
+        </div>
     </form>
     </div>
     </main> 
